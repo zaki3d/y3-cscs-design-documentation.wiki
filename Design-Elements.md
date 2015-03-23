@@ -13,14 +13,19 @@ These are some of the common elements used throughout the app. Please to this do
 ##Colors<a name="#colors"></a>
 #####Primary
 1. `#4A90E2` - Royal Blue
-2. `#F8F8F8` - Base grey
-3. `#000000` - Solid Black
+1. `#F8F8F8` - Base grey
+1. `#000000` - Solid Black
 
 #####Secondary
+1. 
 
 #####Grey
+1. `#DADADA` - Gainsboro
+1. `#EEEEEE` - White Smoke
 
 #####Gradients
+1. `#1968C2(Top) - #095CBB(Bottom)` - Royal Blue Gradient
+1. `#FFFFFF(Top) - #F8F8F8(Bottom)` - Grey Gradient
 
 ##Navigations<a name="#navigations"></a>
 Test
