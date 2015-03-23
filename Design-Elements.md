@@ -17,7 +17,14 @@ These are some of the common elements used throughout the app. Please to this do
 1. `#000000` - Solid Black
 
 #####Secondary
-1. 
+1. `#ECF8FE` - Alice Blue
+1. `#95C0F3` - Sky Blue
+1. `#FFEFBD` - Moccasin
+1. `#F9D415` - Turbo
+1. `#D7F6B4` - Snow Flurry
+1. `#99DD4F` - Conifer
+1. `#FFD2D2` - Pink
+1. `#FF6666` - Bittersweet
 
 #####Grey
 1. `#DADADA` - Gainsboro
