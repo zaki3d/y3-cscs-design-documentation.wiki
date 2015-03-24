@@ -22,18 +22,19 @@ These are some of the common elements used throughout the app. Please refer to t
 1. ![Moccasin](https://s3.amazonaws.com/f.cl.ly/items/3N3K1o1j3g0v2W3F1b16/col-sec-yellow-1.png) `#FFEFBD` - Moccasin
 1. ![Turbo](https://s3.amazonaws.com/f.cl.ly/items/0n0s3M1X1f0i3I2d0y2b/col-sec-yellow-2.png) `#F9D415` - Turbo
 1. ![Snow Flurry](https://s3.amazonaws.com/f.cl.ly/items/1H3F0O1t0X2w42191r1Q/col-sec-green-1.png) `#D7F6B4` - Snow Flurry
-1. ![Conifer]() `#99DD4F` - Conifer
-1. ![Pink]() `#FFD2D2` - Pink
-1. ![Bittersweet]() `#FF6666` - Bittersweet
+1. ![Conifer](https://s3.amazonaws.com/f.cl.ly/items/3R3E2c0y3n1B2a15060U/col-sec-green-2.png) `#99DD4F` - Conifer
+1. ![Pink](https://s3.amazonaws.com/f.cl.ly/items/3j0v0e0o1Q36061K0B3v/col-sec-red-1.png) `#FFD2D2` - Pink
+1. ![Bittersweet](https://s3.amazonaws.com/f.cl.ly/items/0E3r1I1H2g3c00132109/col-sec-red-2.png) `#FF6666` - Bittersweet
 
 #####Grey
-1. ![]() `#999999` - Nobel Grey
-1. ![]() `#DADADA` - Gainsboro Grey
-1. ![]() `#EEEEEE` - Cement Grey
+1. ![Nobel Grey](https://s3.amazonaws.com/f.cl.ly/items/2w1O3C113b3E2M1T3S0O/col-grey-1.png) `#999999` - Nobel Grey
+1. ![Gainsboro Grey](https://s3.amazonaws.com/f.cl.ly/items/182w0H2M350z0T411T1N/col-grey-2.png) `#DADADA` - Gainsboro Grey
+1. ![Cement Grey](https://s3.amazonaws.com/f.cl.ly/items/0F331P2n3A3u2J392y12/col-grey-3.png) `#EEEEEE` - Cement Grey
 
 #####Gradients
-1. ![]() `#1968C2(Top) - #095CBB(Bottom)` - Royal Blue Gradient
-1. ![]() `#FFFFFF(Top) - #F8F8F8(Bottom)` - Grey Gradient
+1. ![Royal Blue Gradient](https://s3.amazonaws.com/f.cl.ly/items/062M2K3M3F092R0G3G2s/col-grad-blue.png) `#1968C2(Top) - #095CBB(Bottom)` - Royal Blue Gradient
+1. ![Grey Gradient](https://s3.amazonaws.com/f.cl.ly/items/2L0I1A2r3o3V412D2N41/col-grad-grey-1.png) `#FFFFFF(Top) - #F8F8F8(Bottom)` - Grey Gradient (Up)
+1. ![Grey Gradient](https://s3.amazonaws.com/f.cl.ly/items/1f3H3w3d431f3P1e0i3j/col-grad-grey-2.png) `#FAFAFA(Top) - #F0F0F0(Bottom)` - Grey Gradient (Down)
 
 ##Navigations<a name="#navigations"></a>
 Test
