@@ -3,7 +3,7 @@ These are some of the common elements used throughout the app. Please refer to t
 ##Table of Contents
 1. [Colors](#colors)
 1. [Navigations](#navigations)
-1. [Fonts] (#fonts)
+1. [Fonts](#fonts)
 1. [Form Elements](#form-elements)
 1. [Buttons and Switches](#buttons-switches)
 1. [Tables](#tables)
@@ -43,29 +43,98 @@ These are the colors for the default theme of the app. For better consistency, c
 
 ##Navigations<a name="#navigations"></a>
 1. Main Navigation
-![](https://www.evernote.com/shard/s38/sh/53cbd344-b125-489f-8756-070f11159255/28ecf15c224de77dfdbda5f84a63d752/deep/0/nav-main.png)
-Code:
-```css
-.nav-main {
-  background-image: linear-gradient(-180deg, #1968C2 0%, #095CBB 100%);
-  box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.3);
-  color: rgba(255,255,255,0.4);
-}
-
-.nav-main a:hover {
-  color: rgba(255,255,255,1);
-}
-
-.nav-main a:active {
-  color: rgba(255,255,255,1);
-}
-```
+	![](https://www.evernote.com/shard/s38/sh/53cbd344-b125-489f-8756-070f11159255/28ecf15c224de77dfdbda5f84a63d752/deep/0/nav-main.png)
+	HTML:
+	```html
+	<div class="nav-main">
+		<ul>
+			<li><a href="#">Link Item</a></li>
+			<li><a href="#">Link Item</a></li>
+			<li><a href="#">Link Item</a></li>
+		</ul>
+	</div>
+	```
+	CSS:
+	```css
+	.nav-main {
+		background-image: linear-gradient(-180deg, #1968C2 0%, #095CBB 100%);
+		padding: 20px 24px;
+		box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.3);
+		color: rgb(112,161,216);
+		color: rgba(255,255,255,0.4);
+	}
+	.nav-main ul {
+		padding: 0;
+		margin: 0;
+		list-style-type: none;
+	}
+	.nav-main ul li {
+		padding: 0 14px;
+		display: inline;
+	}
+	.nav-main ul li:first-child {
+		padding-left: 0;
+	}
+	.nav-main ul li a {
+		color: rgb(112,161,216);
+		color: rgba(255,255,255,0.4);
+		text-decoration: none;
+	}
+	.nav-main ul li a:hover, .nav-main ul li a:active {
+		color: #FFFFFF;
+	}
+	```
 
 1. Local Navigation
-![Local Navigation](https://www.evernote.com/shard/s38/sh/29238709-8f7b-4c5c-8024-a20af9d7e762/224ccf83fbe964b053c2ce5ba45d899f/deep/0/nav-local.png)
-
-1. Local Navigation (with icons)
-![Local Navigation with Icons](https://www.evernote.com/shard/s38/sh/85e7d348-ad7a-41b6-a9bb-7c6cb6b90f05/dde345a0277746fdab816164b0589ba8/deep/0/nav-local-icons.png)
+	![](https://www.evernote.com/shard/s38/sh/29238709-8f7b-4c5c-8024-a20af9d7e762/224ccf83fbe964b053c2ce5ba45d899f/deep/0/nav-local.png)
+	HTML:
+	```html
+	<div class="nav-local">
+		<ul>
+			<li><a href="#">Link Item</a></li>
+			<li><a href="#">Link Item</a></li>
+			<li><a href="#">Link Item</a></li>
+		</ul>
+	</div>
+	```
+	CSS:
+	```css
+	.nav-local {
+		padding: 14px;
+		border-bottom: 1px solid #DADADA;
+		color: #000000;
+	}
+	.nav-local ul {
+		padding: 0;
+		margin: 0;
+		list-style-type: none;
+	}
+	.nav-local ul li {
+		padding: 0 8px;
+		display: inline;
+	}
+	.nav-local ul li:first-child {
+		padding-left: 0;
+	}
+	.nav-local ul li a {
+		padding: 4px 8px;
+		background: #FFFFFF;
+		border-radius: 2px;
+		color: #000000;
+		text-decoration: none;
+	}
+	.nav-local ul li a:hover {
+		padding: 4px 8px;
+		background: #EEEEEE;
+		border-radius: 2px;
+	}
+	.nav-local ul li a:active {
+		padding: 4px 8px;
+		background: #ECF8FE;
+		border-radius: 2px;
+		color: #4A90E2;
+	}
+	```
 
 ##Fonts<a name="#fonts"></a>
 ##Form Elements<a name="#form-elements"></a>
