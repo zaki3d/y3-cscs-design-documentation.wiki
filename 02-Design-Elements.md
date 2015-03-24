@@ -10,10 +10,8 @@ These are some of the common elements used throughout the app. Please refer to t
 1. [Form Elements](#form-elements)
 1. [Buttons and Switches](#buttons-switches)
 1. [Tables](#tables)
-1. [Tiers](#tiers)
 1. [Alerts](#alerts)
 1. [Dialogs](#dialogs)
-1. [Themes](#themes)
 
 ##Colors<a name="#colors"></a>
 These are the colors for the default theme of the app. For better consistency, colors used throughout the app should be strictly limited to the default palette below (unless a different theme is picked in which a different palette will be prepared).
@@ -330,9 +328,49 @@ These are the colors for the default theme of the app. For better consistency, c
 
 	![](https://www.evernote.com/shard/s38/sh/d6407ed9-caed-4fc9-822d-b62005846d0e/b4edf17c4fe158954a8129c9c67c8567/deep/0/table-with-controls.png)
 
-##Tiers<a name="#tiers"></a>
 ##Alerts<a name="#alerts"></a>
-Test
+####Basic alerts
+1. Info
+
+	![](https://www.evernote.com/shard/s38/sh/84f49328-2aaf-42a3-b1eb-d769fdc84e45/263655dd0014efb037e50c2a66d1cbef/deep/0/alert-basic-info.png)
+
+1. Success
+
+	![](https://www.evernote.com/shard/s38/sh/1d9af14a-4f9b-43be-91a3-ed6e3149a006/053f86b1485c7174e9069bf95edf71a9/deep/0/alert-basic-success.png)
+
+1. Error
+
+	![](https://www.evernote.com/shard/s38/sh/3d428f08-effe-4eff-b1b2-621ff80df43b/60ac2e90acd0812ac1db9789686f0050/deep/0/alert-basic-error.png)
+
+1. Danger
+
+	![](https://www.evernote.com/shard/s38/sh/3c7cc9f1-4ac8-4414-9d00-8e44baf0f3e6/52e821e8bbb7c324326ea568837bc347/deep/0/alert-basic-danger.png)
+
+
+####Feedback alerts
+1. Info
+
+	![](https://www.evernote.com/shard/s38/sh/274be7d9-5961-44d3-86ea-bf89f9f51b61/19b0f647164787623413f818a6374a7c/deep/0/alert-feedback-info.png)
+	
+1. Success
+
+	![](https://www.evernote.com/shard/s38/sh/0aeb72ed-3318-4a8f-a0ef-87bab7ffe458/0d8ba3fef2e10bea11979652081e6ab7/deep/0/alert-feedback-success.png)
+	
+1. Error
+
+	![](https://www.evernote.com/shard/s38/sh/2ea07da6-cda2-4ee8-9504-07ffc2e20a5d/9cef08193155cfe0c5763f108cb60455/deep/0/alert-feedback-warning.png)
+	
+1. Danger
+
+	![](https://www.evernote.com/shard/s38/sh/93d39c7c-1a3f-4d02-a387-0b29ae9a9c81/bc804f8fa918010b0d69f4e0f116e1a8/deep/0/alert-feedback-danger.png
+
+	)
 
 ##Dialogs<a name="#dialogs"></a>
-##Themes<a name="#themes"></a>
+1. Big modal
+
+	![](https://www.evernote.com/shard/s38/sh/09c9f4f2-0697-4766-8095-979a83808cd1/fce2236e883765b355d41b5e46c194d5/deep/0/modal-big.png)
+
+1. Small modal
+
+	![](https://www.evernote.com/shard/s38/sh/9c578bee-5ab8-4cfe-a7d1-dadf2112a242/b0b893b67b71fae88a562c110f10d40e/deep/0/modal-small.png)
