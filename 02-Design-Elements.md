@@ -3,7 +3,7 @@ These are some of the common elements used throughout the app. Please refer to t
 ##Table of Contents
 1. [Colors](#colors)
 1. [Navigations](#navigations)
-1. [Fonts](#fonts)
+1. [Type](#type)
 1. [Form Elements](#form-elements)
 1. [Buttons and Switches](#buttons-switches)
 1. [Tables](#tables)
@@ -60,8 +60,6 @@ These are the colors for the default theme of the app. For better consistency, c
 		background-image: linear-gradient(-180deg, #1968C2 0%, #095CBB 100%);
 		padding: 20px 24px;
 		box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.3);
-		color: rgb(112,161,216);
-		color: rgba(255,255,255,0.4);
 	}
 	.nav-main ul {
 		padding: 0;
@@ -102,7 +100,6 @@ These are the colors for the default theme of the app. For better consistency, c
 	.nav-local {
 		padding: 14px;
 		border-bottom: 1px solid #DADADA;
-		color: #000000;
 	}
 	.nav-local ul {
 		padding: 0;
@@ -136,7 +133,32 @@ These are the colors for the default theme of the app. For better consistency, c
 	}
 	```
 
-##Fonts<a name="#fonts"></a>
+##Type<a name="#type"></a>
+1. ![](https://www.evernote.com/shard/s38/sh/b57ba69e-f2d6-4841-b2a9-fab300502076/44ef605018ef518cfbd63b58c53edeb0/deep/0/type-header-1.png)
+	```css
+	h1 {font-size: 36px; color: #000000; line-height: 46px;}
+	```
+
+1. ![](https://www.evernote.com/shard/s38/sh/a1c86f00-4efb-497b-9d27-959a3c04fde8/171e4f72bc48600e802813dfcfe596df/deep/0/type-header-2.png)
+	```css
+	h2 {font-size: 24px; color: #000000; line-height: 36px;}
+	```
+
+1. ![](https://www.evernote.com/shard/s38/sh/c2686a75-9188-496e-b704-8fc796355193/c3dfaf599b5fcb6a7651327657ce4622/deep/0/type-header-3.png)
+	```css
+	h3 {font-size: 21px; color: #000000; line-height: 24px;}
+	```
+
+1. ![](https://www.evernote.com/shard/s38/sh/214bb1e6-8ee1-44f8-b6bf-6d8b694544fc/bde5038f28f3c700ba5b58208ebcfdcc/deep/0/type-header-4.png)
+	```css
+	h4 {font-size: 14px; color: #000000; line-height: 24px;}
+	```
+
+1. ![](https://www.evernote.com/shard/s38/sh/1299409c-3f22-4fe4-b57a-f7c1af773f43/e070e5814d6f1251b35d01e75857956b/deep/0/type-header-4-link.png)
+	```css
+	h4 a {font-size: 14px; color: #4A90E2; line-height: 24px;}
+	```
+
 ##Form Elements<a name="#form-elements"></a>
 ##Buttons and Switches<a name="#buttons-switches"></a>
 ##Tables<a name="#tables"></a>
