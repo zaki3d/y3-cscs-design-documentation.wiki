@@ -43,10 +43,7 @@ These are the colors for the default theme of the app. For better consistency, c
 
 ##Navigations<a name="#navigations"></a>
 1. Main Navigation
- - Background color is **Royal Blue Gradient**.
- - 'Active' and 'Hover' text color is **White**.
- - 'Inactive' text color **White** at 40% opacity.
- ![](https://www.evernote.com/shard/s38/sh/53cbd344-b125-489f-8756-070f11159255/28ecf15c224de77dfdbda5f84a63d752/deep/0/nav-main.png)
+![](https://www.evernote.com/shard/s38/sh/53cbd344-b125-489f-8756-070f11159255/28ecf15c224de77dfdbda5f84a63d752/deep/0/nav-main.png)
 Code:
 ```css
 .nav-main {
