@@ -55,6 +55,10 @@ Code:
 .nav-main a:hover {
   color: rgba(255,255,255,1);
 }
+
+.nav-main a:active {
+  color: rgba(255,255,255,1);
+}
 ```
 
 1. Local Navigation
