@@ -33,4 +33,4 @@ Services:
 
 Libraries:
 
-1. [Typer JS](http://cosmos.layervault.com/typer-js.html) - Create webfont
+1. [Typer JS](http://cosmos.layervault.com/typer-js.html) - JS for typing effect
