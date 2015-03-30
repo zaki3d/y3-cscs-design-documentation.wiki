@@ -1,4 +1,8 @@
-These are the color spec for the different themes. Note that these colors replaces only 3 colors from the main theme — the primary color (Royal Blue), the complimentary color (Alice Blue), and gradient (Royal Blue Gradient).
+These are the color spec for the different themes. Note that these colors replaces only 3 colors from the main theme:
+
+1. Royal Blue - Primary color,
+1. Alice Blue - Complimentary color, and
+1. Royal Blue Gradient - Main gradient
 
 The remaining colors are used consistently across all themes.
 
