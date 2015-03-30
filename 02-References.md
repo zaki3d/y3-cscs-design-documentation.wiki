@@ -2,7 +2,8 @@ For additional references on the design, refer to the links below:
 
 ####Design References
 1. [Wireframe (.jpg)](https://vltlabs.box.com/s/vxkf4qif3zd1hkj2s3a6)
-1. [Hi-fi UI design (InVision)](http://invis.io/5X24MCIGS) - **Exported views for main CSCS app**
+1. [Hi-fi CSCS app design (InVision)](http://invis.io/5X24MCIGS) - **Exported views for main CSCS app**
+1. [Hi-fi CSCS website design (InVision)](https://projects.invisionapp.com/share/5X24MCIGS#/screens/70484470?maintainScrollPosition=false) - **Exported views for the CSCS website**
 1. [Themes preview (.jpg)](https://vltlabs.box.com/s/4wjaqt4gcoxd1g8k4erc9eq8qrjbfw7b)
 
 ####Source Files
