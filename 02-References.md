@@ -21,5 +21,13 @@ For additional references on the design, refer to the links below:
 1. [Fontello](http://fontello.com/) - Webfont creation service
 
 ####External Links
+Iconset:
 1. [Entypo Iconset](http://www.entypo.com/)
 1. [FontAwesome Iconset](http://fortawesome.github.io/Font-Awesome/)
+
+Services:
+1. [Fontello](http://fontello.com/) - Create custom iconfont
+1. [Font Squirrel](http://www.fontsquirrel.com/tools/webfont-generator) - Create webfont
+
+Libraries:
+1. [Typer JS](http://cosmos.layervault.com/typer-js.html) - Create webfont
