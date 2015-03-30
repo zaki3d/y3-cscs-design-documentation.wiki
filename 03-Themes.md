@@ -8,7 +8,7 @@ The remaining colors are used consistently across all themes.
 1. [Limerick Green](#green)
 1. [Cerise Pink](#pink)
 1. [Purple Heart](#purple)
-1. [Festival Yellow](#yellow)
+1. [Festival Yellow](#festival)
 
 ##Alizarin Red<a name="#red"></a>
 
@@ -37,7 +37,7 @@ The remaining colors are used consistently across all themes.
 #####Gradients
 1. ![](https://www.evernote.com/shard/s38/sh/a6ef6b30-658d-45da-8471-0f696f9e2a37/04fd7752f464e380b992ba1b2023fea6/deep/0/col-grad-green.png) `#7EB61B(Top) - #429321(Bottom)` - Limerick Green Gradient
 
-####Cerise Pink<a name="#pink"></a>
+##Cerise Pink<a name="#pink"></a>
 
 #####Primary
 1. ![](https://www.evernote.com/shard/s38/sh/1579db8c-c3bd-4a2e-bc59-b18eab609029/e022800df90ad84c2f2dfda2533c91f3/deep/0/col-pri-pink.png) `#FA487E` - Cerise Pink
@@ -46,7 +46,7 @@ The remaining colors are used consistently across all themes.
 #####Gradients
 1. ![](https://www.evernote.com/shard/s38/sh/3e0ddba2-745b-43ff-8db9-f05762c509e4/a0eed179b7bc35f6f5527df4ef6a149d/deep/0/col-grad-pink.png) `#FA487E(Top) - #C90350(Bottom)` - Cerise Pink Gradient
 
-####Purple Heart<a name="#purple"></a>
+##Purple Heart<a name="#purple"></a>
 
 #####Primary
 1. ![](https://www.evernote.com/shard/s38/sh/028ab7ea-0255-4b08-beb2-f8495f0830cc/c1bd7513853045b0eed190a2cc459658/deep/0/col-pri-purple.png) `#7C48FA` - Purple Heart
@@ -55,7 +55,7 @@ The remaining colors are used consistently across all themes.
 #####Gradients
 1. ![](https://www.evernote.com/shard/s38/sh/c62c0d02-82da-4cf3-a31a-f958143e5cdb/bf3aca0fbd796280efce4025f1e8bb27/deep/0/col-grad-purple.png) `#7B46F8(Top) - #5904B6(Bottom)` - Purple Heart Gradient
 
-####Festival Yellow<a name="#yellow"></a>
+##Festival Yellow<a name="#yellow"></a>
 
 #####Primary
 1. ![](https://www.evernote.com/shard/s38/sh/69a4e184-6fa4-48ff-8f67-d420f3d63ee8/ec1d4ed36cc7cda7c593ff994464e646/deep/0/col-pri-yellow.png) `#E5D401` - Festival Yellow
